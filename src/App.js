@@ -504,7 +504,8 @@ function CitizenDashboard() {
           title="Total Complaints"
           value={complaints.length}
           icon={<FileText />}
-        /> 
+        />
+
         <Stat
           title="Pending"
           value={complaints.filter(
